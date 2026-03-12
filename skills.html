@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skills</title>
+<style>
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:lightgoldenrodyellow; /* pink background */
+    color: #000;
+}
+/* navigation bar */
+nav{
+    display: flex;    
+    justify-content: space-between;
+    align-items:center;
+    padding: 15px 40px;
+    background-color: lightsalmon;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color:#555;
+}
+/* SKILLS PAGE */
+
+.skills-page{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:40px;
+}
+
+.skills-title{
+    margin-bottom:40px;
+    text-align:center;
+}
+
+/* skills container */
+.skills-box{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+/* circular skills */
+.skill-card{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:scale(1.08);
+    background:lightsalmon;
+}
+
+/* text */
+.skill-card h3{
+    margin:5px 0;
+}
+
+.skill-card ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+    font-size:13px;
+}
+footer{
+    background-color:lightsalmon;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>My Portfolio</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="skills-page">
+
+<h1 class="skills-title"><u>Skills</u></h1>
+
+<div class="skills-box">
+
+<div class="skill-card">
+<h3>HTML</h3>
+<ul>
+<li>Basics</li>
+<li>Hyperlinks</li>
+</ul>
+</div>
+
+<div class="skill-card">
+<h3>CSS</h3>
+<ul>
+<li>Styling</li>
+<li>Flexbox</li>
+</ul>
+</div>
+
+<div class="skill-card">
+<h3>Java</h3>
+<ul>
+<li>OOP</li>
+<li>DSA</li>
+</ul>
+</div>
+
+<div class="skill-card">
+<h3>JavaScript</h3>
+<ul>
+<li>DOM</li>
+<li>Events</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+<footer>
+© My Portfolio 2026
+</footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>  
+<h2> Dollar to rupee converter</h2>
+Enter dollars <input type="number" id="num1" oninput="calculate()">
+<p id="result"></p>
+<script>
+function calculate() {
+    let a = Number(num1.value);
+    result.innerText = "Rupees: " + (a *91.08);
+}
+</script>
+</body>
+</html>
+

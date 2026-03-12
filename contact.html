@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:lightgoldenrodyellow;
+    color:#000000;
+}
+
+/* navigation bar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background-color:lightsalmon;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+    margin:0;
+    padding:0;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#000000;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#333333;
+}
+
+h2{
+    color:#000000;
+}
+
+/* contact page */
+
+.contact-page{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background-color:lightgoldenrodyellow;
+}
+
+.contact-title{
+    margin-top:30px;
+    margin-bottom:40px;
+}
+
+.contact-box{
+    background-color:#ffffff;
+    padding:40px 60px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    width:400px;
+    border:none;
+}
+
+/* get in touch title */
+
+.touch-title{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* inputs */
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:6px;
+    border:1px solid #cccccc;
+    background-color:#f5f5f5;
+}
+
+/* buttons */
+
+.contact-box input[type="submit"],
+.contact-box input[type="reset"]{
+    width:48%;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+/* contact info */
+
+.contact-info{
+    margin-top:30px;
+    text-align:center;
+    font-size:18px;
+}
+footer{
+    background-color:lightsalmon;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>My Portfolio</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="contact-page">
+
+<h1 class="contact-title"><u>Contact</u></h1>
+
+<form action="#" method="post">
+
+<fieldset class="contact-box">
+
+<h2 class="touch-title">Get in touch</h2>
+
+<label for="name">Enter Name:</label><br>
+<input type="text" id="name" name="name" required><br><br>
+
+<label for="email">Enter Email:</label><br>
+<input type="email" id="email" name="email" required><br><br>
+
+<label for="message">Enter Message:</label><br>
+<textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</fieldset>
+
+</form>
+
+<div class="contact-info">
+<p>Email: shlokasree@gmail.com</p>
+<p>Phone: 9030872873</p>
+</div>
+
+</section>
+<footer>
+© My Portfolio 2026
+</footer>
+</body>
+</html>
